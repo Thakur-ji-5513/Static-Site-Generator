@@ -12,8 +12,8 @@ A Python-based command-line tool that transforms Markdown files into a full HTML
 ## How it Works
 
 The program follows a specific build pipeline:
-1. Deletes everything in the `public` directory to ensure a clean build.
-2. Copies all static assets (images, styles) from `static` to `public`.
+1. Deletes everything in the `docs` directory to ensure a clean build.
+2. Copies all static assets (images, styles) from `static` to `docs`.
 3. Starting at `content/`, it crawls every `.md` file.
 4. Converts Markdown blocks (headers, lists, code blocks) into HTML tags.
 5. Wraps the generated HTML in the `template.html` and writes the result to the destination.
