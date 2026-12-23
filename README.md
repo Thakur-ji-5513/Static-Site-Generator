@@ -28,3 +28,8 @@ The program follows a specific build pipeline:
 2. Run the generator:
    ```bash
    python3 src/main.py
+
+(Heads up- Ensure the build script serves the generated website from the docs directory, as GitHub Pages uses docs as its publishing source. A simple dir name conflict most probably you gotta:
+ - bash main.sh
+ - cd docs
+ - python3 -m http.server 8888)
