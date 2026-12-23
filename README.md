@@ -25,11 +25,14 @@ The program follows a specific build pipeline:
 
 ### Usage
 1. Place your Markdown files in the `/content` folder.
-2. Run the generator:
+2. To preview locally, run:
    ```bash
-   python3 src/main.py
+   bash main.sh
+   ```
+   Then open `http://localhost:8888`.
 
-(Heads up- Ensure the build script serves the generated website from the docs directory, as GitHub Pages uses docs as its publishing source. A simple dir name conflict most probably you gotta:
- - bash main.sh
- - cd docs
- - python3 -m http.server 8888)
+3. Before publishing this project site on GitHub Pages, generate the output with:
+   ```bash
+   bash build.sh
+   ```
+   This sets the `/Static-Site-Generator/` base path required by the repository's Pages URL. Configure GitHub Pages to publish the `docs` directory, and include the regenerated `docs` output when deploying. Do not use `main.sh` to generate the published output; it is for local preview, where the site is served from the domain root.

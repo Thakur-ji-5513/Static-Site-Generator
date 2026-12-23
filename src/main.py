@@ -14,11 +14,11 @@ def main():
     else:
         basePath = "/"
 
-    print(f"deleting public dir")
+    print(f"deleting docs dir")
 
     if os.path.exists(dir_path_docs):
         shutil.rmtree(dir_path_docs)
-    print("Copying static files to public directory...")
+    print("Copying static files to docs directory...")
 
     copy_cont(dir_path_static,dir_path_docs)
     
